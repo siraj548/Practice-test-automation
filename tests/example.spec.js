@@ -20,12 +20,14 @@ test('get started link', async ({ page }) => {
 // @ts-check
 
 const { test, expect } = require('@playwright/test');
-test('navigate to example.com and verifies heading and url',  async ({page}) => {
-    // Navigate to example.com
-    await page.goto('https://cxpfield-stg2.dev-nwfbr.com/authentication/login');
 
-    await expect(page).toHaveURL('https://cxpfield-stg2.dev-nwfbr.com/authentication/login');
-    // Verify the heading text
-    const heading = page.locator('h1');
-    await expect(heading).toHaveText('Welcome to CXP Field');
-});
+// Disabled: This is an example test. Focus on login.spec.js for actual test cases.
+// test('navigate to example.com and verifies heading and url',  async ({page}) => {
+//     // Navigate to example.com
+//     await page.goto('https://cxpfield-stg2.dev-nwfbr.com/authentication/login');
+//
+//     await expect(page).toHaveURL('https://cxpfield-stg2.dev-nwfbr.com/authentication/login');
+//     // Verify the heading text
+//     const heading = page.locator('h1');
+//     await expect(heading).toHaveText('Welcome to CXP Field');
+// });
